@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Nero-Engine/plasterer-pack",
+  "title": "Plasterer Pack",
+  "description": "Live UK listed building, conservation area and render weather checks, plus plastering quotes",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/Nero-Engine/plasterer-pack-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://plasterer-pack.nerolabs.workers.dev/docs",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://plasterer-pack.nerolabs.workers.dev/mcp"
+    }
+  ]
+}

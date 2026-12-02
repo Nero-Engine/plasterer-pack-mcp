@@ -1,0 +1,22 @@
+# Installing Plasterer Pack (remote MCP server, no install needed)
+
+Plasterer Pack is a hosted remote MCP server. There is nothing to download, build or run, and no API key.
+
+Add this to the MCP settings file (in Cline: MCP Servers, Configure, then cline_mcp_settings.json):
+
+```json
+{
+  "mcpServers": {
+    "plasterer-pack": {
+      "type": "streamableHttp",
+      "url": "https://plasterer-pack.nerolabs.workers.dev/mcp",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
+```
+
+Save the file. The server's tools appear straight away. To check it works, ask the assistant to list the server's tools.
+
+Docs: https://plasterer-pack.nerolabs.workers.dev/docs
