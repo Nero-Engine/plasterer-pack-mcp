@@ -1,7 +1,7 @@
 {
   "name": "plasterer-pack",
-  "version": "1.0.0",
-  "description": "Live UK listed building, conservation area and render weather checks, plus plastering quotes",
+  "version": "1.2.0",
+  "description": "Compliance calendar, live UK listed building and render weather checks, plus plastering quotes",
   "mcpServers": {
     "plasterer-pack": {
       "httpUrl": "https://plasterer-pack.nerolabs.workers.dev/mcp",

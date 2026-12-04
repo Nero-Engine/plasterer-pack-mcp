@@ -1,5 +1,7 @@
 # Plasterer Pack
 
+[![Plasterer Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/plasterer-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/plasterer-pack)
+
 Free tools, with live UK listed building, conservation area and Article 4 checks, a live render and lime weather forecast check and a live waste carrier register lookup, that a UK plasterer's or drylining firm's AI assistant uses on the job: a materials take-off from room sizes (bags, boards and sundries), plastering and rendering quotes per m2 against a day rate, drying times before painting or tiling, and the rules before work: asbestos in Artex, lime on old walls, render planning, Part L and fire rated board.
 
 **Endpoint:** `https://plasterer-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
